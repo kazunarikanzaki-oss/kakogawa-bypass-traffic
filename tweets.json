@@ -1,7 +1,39 @@
 {
   "screen_name": "mlit_himeji",
-  "fetched_at": "2026-11-28T21:14:51.713238+00:00",
+  "fetched_at": "2026-11-29T02:17:30.725748+00:00",
   "tweets": [
+    {
+      "id": "2126854283081687046",
+      "created_at": "2026-11-29T01:42:30+00:00",
+      "created_at_raw": "Sun Nov 29 01:42:30 +0000 2026",
+      "text": "#国道29号 #凍結 の恐れ 通行注意\n＊地面が黒く見えている場所でも凍結している場合もあります。冬用タイヤなどを装着して通行ください\n#姫路河川国道事務所　ライブカメラ画像は事務所HP（https://t.co/YW5E17Zzc5）で確認ください。 https://t.co/7SYGUTPpbD",
+      "permalink": "/mlit_himeji/status/2126854283081687046",
+      "urls": [
+        {
+          "url": "https://t.co/YW5E17Zzc5",
+          "expanded_url": "https://www-1.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html",
+          "display_url": "www-1.kkr.mlit.go.jp/himeji/bousai/…"
+        }
+      ],
+      "photos": [
+        "https://pbs.twimg.com/media/HYQarr1agAAIogf.jpg"
+      ]
+    },
+    {
+      "id": "2126813393973567690",
+      "created_at": "2026-11-28T23:00:02+00:00",
+      "created_at_raw": "Sat Nov 28 23:00:02 +0000 2026",
+      "text": "【11月29日 昼間の工事規制予定】\n国道2号:車線規制を伴う工事予定なし\n国道29号:車線規制を伴う工事予定なし\n最新の規制情報はこちらhttps://t.co/QFlePRYrlk",
+      "permalink": "/mlit_himeji/status/2126813393973567690",
+      "urls": [
+        {
+          "url": "https://t.co/QFlePRYrlk",
+          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
+          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
+        }
+      ],
+      "photos": []
+    },
     {
       "id": "2126772522167517607",
       "created_at": "2026-11-28T20:17:37+00:00",
@@ -314,45 +346,6 @@
         }
       ],
       "photos": []
-    },
-    {
-      "id": "2125780860557517103",
-      "created_at": "2026-11-26T02:37:06+00:00",
-      "created_at_raw": "Thu Nov 26 02:37:06 +0000 2026",
-      "text": "11時35分頃の #事故 により、岡山方面行 #加古川バイパス #加古川JCT(71.1kp)付近　車線規制を行っています。\n渋滞情報は(https://t.co/LCKf1GlV9F）をご確認下さい。\nライブカメラ画像は事務所HP（https://t.co/oqwGttvBP4）で確認ください。\n#姫路バイパス #太子竜野バイパス ＃渋滞 https://t.co/P09tDN1bIN",
-      "permalink": "/mlit_himeji/status/2125780860557517103",
-      "urls": [
-        {
-          "url": "https://t.co/LCKf1GlV9F",
-          "expanded_url": "https://www.jartic.or.jp/",
-          "display_url": "jartic.or.jp"
-        },
-        {
-          "url": "https://t.co/oqwGttvBP4",
-          "expanded_url": "https://www-1.kkr.mlit.go.jp/himeji/bousai/livecam/r2.html",
-          "display_url": "www-1.kkr.mlit.go.jp/himeji/bousai/…"
-        }
-      ],
-      "photos": [
-        "https://pbs.twimg.com/media/HYBKRplbAAAN8JF.jpg"
-      ]
-    },
-    {
-      "id": "2125768370838708363",
-      "created_at": "2026-11-26T01:47:29+00:00",
-      "created_at_raw": "Thu Nov 26 01:47:29 +0000 2026",
-      "text": "#国道29号　積雪・凍結路 ノーマルタイヤは 法令違反\n＊地面が黒く見えている場所でも凍結している場合もあります。冬用タイヤなどを装着して通行ください。\n#姫路河川国道事務所　ライブカメラ画像は事務所HP（https://t.co/YW5E17Zzc5）で確認ください。 https://t.co/frB11iLGzK",
-      "permalink": "/mlit_himeji/status/2125768370838708363",
-      "urls": [
-        {
-          "url": "https://t.co/YW5E17Zzc5",
-          "expanded_url": "https://www-1.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html",
-          "display_url": "www-1.kkr.mlit.go.jp/himeji/bousai/…"
-        }
-      ],
-      "photos": [
-        "https://pbs.twimg.com/media/HYA_DQQaAAAcDNU.jpg"
-      ]
     }
   ]
 }
