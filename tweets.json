@@ -1,7 +1,22 @@
 {
   "screen_name": "mlit_himeji",
-  "fetched_at": "2026-12-05T22:43:46.310125+00:00",
+  "fetched_at": "2026-12-06T03:33:13.994490+00:00",
   "tweets": [
+    {
+      "id": "2129351360126865797",
+      "created_at": "2026-12-05T23:05:00+00:00",
+      "created_at_raw": "Sat Dec 05 23:05:00 +0000 2026",
+      "text": "【12月6日 昼間の工事規制予定】\n国道2号:車線規制を伴う工事予定なし\n国道29号:車線規制を伴う工事予定なし\n最新の規制情報はこちらhttps://t.co/QFlePRYZaS",
+      "permalink": "/mlit_himeji/status/2129351360126865797",
+      "urls": [
+        {
+          "url": "https://t.co/QFlePRYZaS",
+          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
+          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
+        }
+      ],
+      "photos": []
+    },
     {
       "id": "2129198459899318328",
       "created_at": "2026-12-05T12:57:26+00:00",
@@ -326,21 +341,6 @@
       "created_at_raw": "Thu Dec 03 23:51:03 +0000 2026",
       "text": "【12月4日 昼間の工事規制予定】\n国道29号:波賀町日ノ原(57.8kp) 9:00～24:00 片側交互通行\n姫路市安富町狭戸(16.6kp) 9:00～17:00 片側交互通行\n姫路市林田町六九谷(11.6kp)～姫路市石倉(6.0kp) 9:00～17:00 移動片側交互通行\n最新の規制情報はこちらhttps://t.co/QFlePRYZaS",
       "permalink": "/mlit_himeji/status/2128638175967068531",
-      "urls": [
-        {
-          "url": "https://t.co/QFlePRYZaS",
-          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
-          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
-        }
-      ],
-      "photos": []
-    },
-    {
-      "id": "2128637962640580858",
-      "created_at": "2026-12-03T23:50:13+00:00",
-      "created_at_raw": "Thu Dec 03 23:50:13 +0000 2026",
-      "text": "【12月4日 昼間の工事規制予定】\n国道2号:岡山方面 BP福田(101kp)～門前(103.5kp) 9:00～17:00 車線規制\n最新の規制情報はこちらhttps://t.co/QFlePRYZaS",
-      "permalink": "/mlit_himeji/status/2128637962640580858",
       "urls": [
         {
           "url": "https://t.co/QFlePRYZaS",
