@@ -1,7 +1,90 @@
 {
   "screen_name": "mlit_himeji",
-  "fetched_at": "2026-12-18T08:09:17.384750+00:00",
+  "fetched_at": "2026-12-18T15:00:53.541499+00:00",
   "tweets": [
+    {
+      "id": "2133910507044401431",
+      "created_at": "2026-12-18T13:01:25+00:00",
+      "created_at_raw": "Fri Dec 18 13:01:25 +0000 2026",
+      "text": "#国道29号　積雪・凍結路 ノーマルタイヤは 法令違反\n＊地面が黒く見えている場所でも凍結している場合もあります。冬用タイヤなどを装着して通行ください。\n#姫路河川国道事務所　　ライブカメラ画像は事務所HP（https://t.co/rGcj9Sj9wB）で確認ください。 https://t.co/NdzJvMK2LE",
+      "permalink": "/mlit_himeji/status/2133910507044401431",
+      "urls": [
+        {
+          "url": "https://t.co/rGcj9Sj9wB",
+          "expanded_url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html",
+          "display_url": "kkr.mlit.go.jp/himeji/bousai/…"
+        }
+      ],
+      "photos": [
+        "https://pbs.twimg.com/media/HZ0sS3masAAxl9f.jpg"
+      ]
+    },
+    {
+      "id": "2133884173312311797",
+      "created_at": "2026-12-18T11:16:47+00:00",
+      "created_at_raw": "Fri Dec 18 11:16:47 +0000 2026",
+      "text": "岡山方面行  #姫路バイパス    #姫路南(88.7kp) 付近、\n19時10分頃の #事故 の処理終了。\n渋滞情報は(https://t.co/LCKf1GlV9F）をご確認下さい。\nライブカメラ画像は事務所HP（https://t.co/qrYcc4JcTX）で確認ください。\n#加古川バイパス #太子竜野バイパス ＃渋滞",
+      "permalink": "/mlit_himeji/status/2133884173312311797",
+      "urls": [
+        {
+          "url": "https://t.co/LCKf1GlV9F",
+          "expanded_url": "https://www.jartic.or.jp/",
+          "display_url": "jartic.or.jp"
+        },
+        {
+          "url": "https://t.co/qrYcc4JcTX",
+          "expanded_url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r2.html",
+          "display_url": "kkr.mlit.go.jp/himeji/bousai/…"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "2133879244501746006",
+      "created_at": "2026-12-18T10:57:12+00:00",
+      "created_at_raw": "Fri Dec 18 10:57:12 +0000 2026",
+      "text": "最新の規制情報はこちらから→https://t.co/QFlePRYZaS",
+      "permalink": "/mlit_himeji/status/2133879244501746006",
+      "urls": [
+        {
+          "url": "https://t.co/QFlePRYZaS",
+          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
+          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "2133879242522009983",
+      "created_at": "2026-12-18T10:57:11+00:00",
+      "created_at_raw": "Fri Dec 18 10:57:11 +0000 2026",
+      "text": "【12月18日 夜間の工事規制予定】\n国道2号: 大阪方面 BP姫路東(86.4kp)、BP高砂西(81.0kp)22:00～6:00　車線規制\n岡山方面 BP高砂北～高砂西(78.8kp～80.6kp)21:00～6:00 車線規制\nBP姫路南～中地(89.4kp～91.0kp）22:00～6:00 車線規制\n国道29号:車線規制を伴う工事予定なし",
+      "permalink": "/mlit_himeji/status/2133879242522009983",
+      "urls": [],
+      "photos": []
+    },
+    {
+      "id": "2133870280816902646",
+      "created_at": "2026-12-18T10:21:34+00:00",
+      "created_at_raw": "Fri Dec 18 10:21:34 +0000 2026",
+      "text": "19時10分頃の #事故 により、岡山方面行 #姫路バイパス #姫路南(88.7kp) 付近、車線規制を行っています。\n渋滞情報は(https://t.co/LCKf1GlV9F）をご確認下さい。\nライブカメラ画像は事務所HP（https://t.co/qrYcc4JcTX）で確認ください。\n#加古川バイパス #太子竜野バイパス ＃渋滞 https://t.co/DhLAPsbBHf",
+      "permalink": "/mlit_himeji/status/2133870280816902646",
+      "urls": [
+        {
+          "url": "https://t.co/LCKf1GlV9F",
+          "expanded_url": "https://www.jartic.or.jp/",
+          "display_url": "jartic.or.jp"
+        },
+        {
+          "url": "https://t.co/qrYcc4JcTX",
+          "expanded_url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r2.html",
+          "display_url": "kkr.mlit.go.jp/himeji/bousai/…"
+        }
+      ],
+      "photos": [
+        "https://pbs.twimg.com/media/HZ0HqsHbMAAITkn.png"
+      ]
+    },
     {
       "id": "2133805487946924329",
       "created_at": "2026-12-18T06:04:07+00:00",
@@ -266,79 +349,6 @@
         }
       ],
       "photos": []
-    },
-    {
-      "id": "2133334032675193278",
-      "created_at": "2026-12-16T22:50:43+00:00",
-      "created_at_raw": "Wed Dec 16 22:50:43 +0000 2026",
-      "text": "【12月17日 昼間の工事規制予定】\n国道2号:車線規制を伴う工事予定なし\n国道29号:安富町狭戸(16.4kp)、安志(20kp)、山崎町三津(27.7kp)、波賀町戸倉(69.1kp)9:00～17:00 片側交互通行\n最新の規制情報はこちらhttps://t.co/QFlePRYZaS",
-      "permalink": "/mlit_himeji/status/2133334032675193278",
-      "urls": [
-        {
-          "url": "https://t.co/QFlePRYZaS",
-          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
-          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
-        }
-      ],
-      "photos": []
-    },
-    {
-      "id": "2133186755646128618",
-      "created_at": "2026-12-16T13:05:29+00:00",
-      "created_at_raw": "Wed Dec 16 13:05:29 +0000 2026",
-      "text": "#国道29号　積雪・凍結路 ノーマルタイヤは 法令違反\n＊地面が黒く見えている場所でも凍結している場合もあります。冬用タイヤなどを装着して通行ください。\n#姫路河川国道事務所　　ライブカメラ画像は事務所HP（https://t.co/rGcj9Sj9wB）で確認ください。 https://t.co/oIQQ7uVMRW",
-      "permalink": "/mlit_himeji/status/2133186755646128618",
-      "urls": [
-        {
-          "url": "https://t.co/rGcj9Sj9wB",
-          "expanded_url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html",
-          "display_url": "kkr.mlit.go.jp/himeji/bousai/…"
-        }
-      ],
-      "photos": [
-        "https://pbs.twimg.com/media/HZqaBMDaAAATV1V.jpg"
-      ]
-    },
-    {
-      "id": "2133154756294222122",
-      "created_at": "2026-12-16T10:58:20+00:00",
-      "created_at_raw": "Wed Dec 16 10:58:20 +0000 2026",
-      "text": "【12月16日 夜間の工事規制予定】\n国道29号:車線規制を伴う工事予定なし\n最新の規制情報はこちらから→https://t.co/QFlePRYZaS",
-      "permalink": "/mlit_himeji/status/2133154756294222122",
-      "urls": [
-        {
-          "url": "https://t.co/QFlePRYZaS",
-          "expanded_url": "https://www.road-info-prvs.mlit.go.jp/roadinfo",
-          "display_url": "road-info-prvs.mlit.go.jp/roadinfo"
-        }
-      ],
-      "photos": []
-    },
-    {
-      "id": "2133154754469699905",
-      "created_at": "2026-12-16T10:58:20+00:00",
-      "created_at_raw": "Wed Dec 16 10:58:20 +0000 2026",
-      "text": "【12月16日 夜間の工事規制予定】\n国道2号:上下線 たつの市揖保町(104kp) 22:00～6:00 車線規制\n大阪方面 BP姫路南～市川(89.2kp～87.6kp)、BP高砂西～高砂北(80.7kp～77.4kp) 21:00～6:00、BP市川(87.5kp) 2:00～6:00 車線規制\n岡山方面 BP姫路JCT～姫路東(83.4kp～86.2kp) 22:00～2:00 車線規制",
-      "permalink": "/mlit_himeji/status/2133154754469699905",
-      "urls": [],
-      "photos": []
-    },
-    {
-      "id": "2133077437127004230",
-      "created_at": "2026-12-16T05:51:06+00:00",
-      "created_at_raw": "Wed Dec 16 05:51:06 +0000 2026",
-      "text": "【16日（水）15時発表の気象予測】\nこれから明日にかけて、降雪や路面凍結には至らないでしょう。\n（路温、路面状況　17日07時の値）\nR29戸倉・引原 2℃ 湿潤\nR29安積橋 7℃ 湿潤\nR2別所 8℃ 湿潤\nR2上太田JCT 9℃ 湿潤\nR2落地 7℃ 湿潤\n\n日本気象協会発表\nhttps://t.co/mH5ZvjS0iR https://t.co/tByTlZlyrl",
-      "permalink": "/mlit_himeji/status/2133077437127004230",
-      "urls": [
-        {
-          "url": "https://t.co/mH5ZvjS0iR",
-          "expanded_url": "https://www.micosweb.jp/web/himeji/",
-          "display_url": "micosweb.jp/web/himeji/"
-        }
-      ],
-      "photos": [
-        "https://pbs.twimg.com/media/HZo2hJFaQAAfKw7.jpg"
-      ]
     }
   ]
 }
